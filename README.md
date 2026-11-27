@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/terminal/header-terminal-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/terminal/header-terminal-mobile-light.svg">
+  <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/terminal/header-terminal-mobile-dark.svg">
+  <source media="(max-width: 1011px) and (prefers-color-scheme: light)" srcset="assets/terminal/header-terminal-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal/header-terminal-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/terminal/header-terminal-light.svg">
   <img src="assets/terminal/header-terminal-dark.svg" width="100%" alt="Terminal-style header: ASCII portrait of Omar Soubaibi generated from his photograph, next to a summary. Role: AI &amp; Data Engineer. Location: Casablanca, Morocco. Education: EMSI Casablanca and Université Côte d’Azur. Building MAINTiDOC, STOKORA and Selia. Seeking a PFE internship in 2027.">
